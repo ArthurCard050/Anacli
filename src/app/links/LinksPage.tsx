@@ -9,7 +9,7 @@ const links = [
     id: 'resultados',
     label: 'Resultado de Exames',
     icon: Shield,
-    href: 'http://anacli.ddns.com.br:8090/web_laudos/login.asp',
+    href: 'https://sistema.anacli.com.br/web_laudos/login.asp',
     bg: 'bg-accent',
     iconBg: 'bg-white/20',
     textColor: 'text-white',

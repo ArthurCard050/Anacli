@@ -206,7 +206,7 @@ export const mockNotifications: AdminNotification[] = [
 // ═══════════════════════════════════════════════
 //  HELPERS
 // ═══════════════════════════════════════════════
-export const RESULTS_URL = 'http://anacli.ddns.com.br:8090/web_laudos/login.asp';
+export const RESULTS_URL = 'https://sistema.anacli.com.br/web_laudos/login.asp';
 
 export const PAYMENT_METHOD_LABELS: Record<string, string> = {
   pix: 'PIX',

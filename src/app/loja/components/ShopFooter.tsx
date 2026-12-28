@@ -19,7 +19,7 @@ export default function ShopFooter() {
 
   const supportLinks = [
     { label: "FAQ - Perguntas Frequentes", href: "/faq" },
-    { label: "Resultados Online", href: "#resultados" },
+    { label: "Resultados Online", href: "https://sistema.anacli.com.br/web_laudos/login.asp", external: true },
     { label: "Política de Privacidade", href: "/privacidade" },
     { label: "Termos de Uso", href: "#termos" },
   ];
@@ -110,6 +110,8 @@ export default function ShopFooter() {
                 <li key={index}>
                   <a
                     href={link.href}
+                    target={'external' in link && link.external ? '_blank' : undefined}
+                    rel={'external' in link && link.external ? 'noopener noreferrer' : undefined}
                     className="text-sm text-text-secondary-clean hover:text-brand-accent transition-colors block"
                   >
                     {link.label}
